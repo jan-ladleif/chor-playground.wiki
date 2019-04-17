@@ -46,6 +46,12 @@ The `EventDefinition` specifies the concrete trigger type of an event.
 ### `ChoreographyTask`
 
 ### `Participant`
+![image](https://user-images.githubusercontent.com/17142708/56285006-70bb2b00-6116-11e9-98d8-c7feec98b008.png)
+
+- Roles in the choreography are defined using `Participants` contained in `Collaboration` (=> `Choreography`).
+- Mappings between participants of different choreographies may be added with `ParticipantAssociation`.
+
+![image](https://user-images.githubusercontent.com/17142708/56285072-9a745200-6116-11e9-838a-22c1e4554101.png)
 
 ### `Message`
 `Message` specifies the content of the messages exchange between sender and receiver of a task.
