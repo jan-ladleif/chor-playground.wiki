@@ -1,3 +1,21 @@
+This page gives an overview of the relevant metamodel elements for BPMN choreography diagrams.
+
+- [`Definitions`](#-definitions-)
+- [`Gateway`](#-gateway-)
+- [`Event`](#-event-)
+- [`EventDefinition`](#-eventdefinition-)
+- [`ChoreographyActivity`](#-choreographyactivity-)
+  * [`ChoreographyTask`](#-choreographytask-)
+  * [`SubChoreography`](#-subchoreography-)
+  * [`CallChoreography`](#-callchoreography-)
+- [`Participant`](#-participant-)
+- [`Message`](#-message-)
+- [`MessageFlow`](#-messageflow-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+---
+
 ### `Definitions`
 
 - `Definitions` is the top-level element of every choreography model.
@@ -39,11 +57,26 @@ The `EventDefinition` specifies the concrete trigger type of an event.
 
 ![image](https://user-images.githubusercontent.com/17142708/56188051-bac3e400-6024-11e9-949f-1266d1d1ef80.png)
 
-### `SubChoreography`
+### `ChoreographyActivity`
 
-### `CallChoreography`
+- `ChoreographyActivity` is the common superclass of choreography tasks, sub-choreographies and call choreographies.
+- It references at least two `Participants` and one `initiatingParticipantRef`.
 
-### `ChoreographyTask`
+![image](https://user-images.githubusercontent.com/17142708/56285333-428a1b00-6117-11e9-99ba-3e1e3e4bddc0.png)
+
+#### `ChoreographyTask`
+- A `ChoreographyTask` must reference **exactly 2** `Participants`.
+- It must reference at least one `MessageFlow` from the initiating to the other participant, and may reference a second response message flow in the other direction.
+
+#### `SubChoreography`
+- A `SubChoreography` may reference more than 2 `Participants`.
+- It is a `FlowElementsContainer` and thus contains additional `FlowElements`.
+- The contained `FlowElements` use the same `Participants`, `MessageFlows`, etc.
+
+#### `CallChoreography`
+- A `CallChoreography` may reference more than 2 `Participants`.
+- It references another `Choreography` with its own `Participants`, `MessageFlows`, etc.
+- `ParticipantAssociations` must be used to map each participant of the called choreography with one from the list of `participantRefs`.
 
 ### `Participant`
 ![image](https://user-images.githubusercontent.com/17142708/56285006-70bb2b00-6116-11e9-98d8-c7feec98b008.png)
