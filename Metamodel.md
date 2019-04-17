@@ -1,18 +1,16 @@
 This page gives an overview of the relevant metamodel elements for BPMN choreography diagrams.
 
-- [`Definitions`](#-definitions-)
-- [`Gateway`](#-gateway-)
-- [`Event`](#-event-)
-- [`EventDefinition`](#-eventdefinition-)
-- [`ChoreographyActivity`](#-choreographyactivity-)
-  * [`ChoreographyTask`](#-choreographytask-)
-  * [`SubChoreography`](#-subchoreography-)
-  * [`CallChoreography`](#-callchoreography-)
-- [`Participant`](#-participant-)
-- [`Message`](#-message-)
-- [`MessageFlow`](#-messageflow-)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+- [`Definitions`](#definitions)
+- [`Gateway`](#gateway)
+- [`Event`](#event)
+- [`EventDefinition`](#eventdefinition)
+- [`ChoreographyActivity`](#choreographyactivity)
+  * [`ChoreographyTask`](#choreographytask)
+  * [`SubChoreography`](#subchoreography)
+  * [`CallChoreography`](#callchoreography)
+- [`Participant`](#participant)
+- [`Message`](#message)
+- [`MessageFlow`](#messageflow)
 
 ---
 
