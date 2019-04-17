@@ -1,7 +1,15 @@
 ### `Definitions`
-TODO
 
-## Other
+- `Definitions` is the top-level element of every choreography model.
+- It contains a set of `RootElements`, which in particular includes
+  - `Choreography`,
+  - `Message`,
+  - `ItemDefinition` and
+  - `EventDefinition`.
+- There can be multiple `Choreography` instances which may be linked using `CallChoreography`.
+- They share the item and event definitions to be able to correlate them between different choreographies.
+
+![image](https://user-images.githubusercontent.com/17142708/56284344-83ccfb80-6114-11e9-8e73-a41ff4527218.png)
 
 ### `Gateway`
 A `Gateway` is used to split or merge sequence flow.
@@ -27,10 +35,9 @@ The `EventDefinition` specifies the concrete trigger type of an event.
 - Contained in `Definitions`.
 - __An `Event` in our case has exactly one `EventDefinition`.__
 - We do not care about the content of the `EventDefinition`.
+- However, for a catching event to match with a throwing event they need to reference the exact same `EventDefinition`.
 
 ![image](https://user-images.githubusercontent.com/17142708/56188051-bac3e400-6024-11e9-949f-1266d1d1ef80.png)
-
-## Choreography
 
 ### `SubChoreography`
 
